@@ -4,4 +4,5 @@ Let's have a look at what the configurations actually look like. In all examples
   - [[View specific configuration|view-specific-configuration]]
   - [[Leaflet|leaflet]]
   - [[Publish and subscribe signals|publish-subscribe]]
-  - [[Data binding|data-binding]]
+  - [[Data binding between views|data-binding]]
+  - [[Tooltips|tooltips]]

@@ -2,6 +2,10 @@
 - [[How to use|how-to-use]]
 - [[Terminology|terminology]]
 - [[API|api]]
+   - [[addViews|addviews]]
+   - [[removeViews|removeviews]]
+   - [[showSpecInTab|showspecintab]]
+   - [[version|version]]
 - Configuration
   - global configuration
   - view specific configuration

@@ -8,7 +8,7 @@ The global configuration of `vega-multi-view` defines which specs will be added 
 
 With a view specific configuration you can override some of the global settings and add extra parameters that for instance tell `vega-multi-view` which signals to publish or to subscribe to.
 
-This view specific configuration can be added to a spec (inlined), for this you can use the key `vmvConfig` (see [[example #1|example-1]] below). You can also provide a configuration separately. It is also possible to use no view specific configuration at all: then the view will be rendered with the global settings.
+This view specific configuration can be added to a spec (inlined), for this you can use the key `vmvConfig` (see [[example #1|example-1]]). You can also provide a configuration separately. It is also possible to use no view specific configuration at all: then the view will be rendered with the global settings.
 
 Both the global and the view specific configuration, as well as the Vega spec can be created from a:
 * javascript object (POJO)

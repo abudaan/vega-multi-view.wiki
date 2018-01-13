@@ -1,6 +1,9 @@
 ```javascript
 // @flow
-addViews(config: string | ConfigType, type?: "yaml" | "json" | "cson" | "bson" | "json-string"): Promise<any>
+addViews(
+   config: string | ConfigType, 
+   type?: "yaml" | "json" | "cson" | "bson" | "json-string"
+): Promise<any>
 ```
 
 

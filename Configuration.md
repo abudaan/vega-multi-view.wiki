@@ -3,6 +3,6 @@ Let's have a look at what the configurations actually look like. In all examples
   - [[Global configuration|global-configuration]]
   - [[View specific configuration|view-specific-configuration]]
   - [[Leaflet|leaflet]]
-  - [[Publish and subscribe signals|publish-subscribe]]
+  - [[Publish and subscribe signals|publish-and-subscribe-to-signals]]
   - [[Data binding between views|data-binding]]
   - [[Tooltips|tooltips]]

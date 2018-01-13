@@ -12,5 +12,6 @@
   - [[Leaflet|leaflet]]
   - [[Publish and subscribe to signals|publish-and-subscribe-to-signals]]
   - [[Data binding|data-binding]]
-- More Examples
-- Add to your own project
+- [[More Examples|examples]]
+- [[Add to your project|add-to-your-project]]
+- [[See it in action|see-it-in-action]]

@@ -6,10 +6,10 @@
    - [[removeViews|removeviews()]]
    - [[showSpecInTab|showspecintab()]]
    - [[version|version]]
-- Configuration
-  - global configuration
-  - view specific configuration
-  - leaflet
+- [[Configuration|configuration]]
+  - [[Global configuration|global-configuration]]
+  - [[View specific configuration|view-specific-configuration]]
+  - [[Leaflet|leaflet]]
   - [[data binding|data-binding]]
 - More Examples
 - Add to your own project

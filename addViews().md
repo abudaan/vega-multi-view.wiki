@@ -9,7 +9,7 @@ addViews(
 
 You can pass the uri of a global configuration file or the configuration as object or JSON string. If you provide a uri, you can provide the file-type of the configuration file with the optional second argument. If you provide the configuration file as an object or a JSON string you can pass `object` and `json-string` respectively as the second argument. If you leave this empty, `vega-multi-view` will detect the file-type for you.
 
-The types listed below will be explained in detail in [configuration chapter](#configuration).
+The types listed below will be explained in detail in [[configuration chapter|configuration]].
 
 ```javascript
 // @flow

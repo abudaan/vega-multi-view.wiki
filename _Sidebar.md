@@ -1,4 +1,5 @@
-- How to use
+- [[Home|home]]
+- [[How to use|how-to-use]]
 - Terminology
 - API
 - Configuration

@@ -1,7 +1,7 @@
 - [[Home|home]]
 - [[How to use|how-to-use]]
-- Terminology
-- API
+- [[Terminology|terminology]]
+- [[API|api]]
 - Configuration
   - global configuration
   - view specific configuration

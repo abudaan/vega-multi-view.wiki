@@ -12,7 +12,7 @@
   - [[Leaflet|leaflet]]
   - [[Publish and subscribe to signals|publish-and-subscribe-to-signals]]
   - [[Data binding|data-binding]]
-  - [[Tooltips|tooltipd]]
+  - [[Tooltips|tooltips]]
 - [[More Examples|examples]]
   - [[example #1|example1]]
   - [[example #2|example2]]

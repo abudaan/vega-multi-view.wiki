@@ -14,7 +14,7 @@
 - [[Publish and subscribe to signals|publish-and-subscribe-to-signals]]
 - [[Data binding|data-binding]]
 - [[Tooltips|tooltips]]
-- [[More Examples|examples]]
+- [[Examples|examples]]
   - [[example #1|example-1]]
   - [[example #2|example-2]]
   - [[example #3|example-3]]

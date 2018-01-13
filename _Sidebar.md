@@ -4,5 +4,7 @@
 - Configuration
   - global configuration
   - view specific configuration
+  - leaflet
+  - data binding
 - More Examples
 - Add to your own project

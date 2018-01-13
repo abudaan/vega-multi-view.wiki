@@ -34,7 +34,9 @@ const { addViews, removeView } =  require('vega-multi-view');
 You can also add `vega-multi-view` as UMD bundle to your HTML page:
 
 ```html
-<script src="https://cdn.rawgit.com/abudaan/vega-multi-view/v1.1.5/build/vmv.min.js"></script>
+<script
+    src="https://cdn.rawgit.com/abudaan/vega-multi-view/v1.1.5/build/vmv.min.js"
+></script>
 ```
 
 Then in your plain es5 javascript code:
@@ -80,5 +82,9 @@ Note that you do not accidentally add the `.css` extension otherwise the css com
 You can also add the pre-compiled stylesheet to your HTML page:
 
 ```html
-<link rel="stylesheet" type="text/css" href="https://cdn.rawgit.com/abudaan/vega-multi-view/v1.1.5/build/vmv.css" />
+<link
+    rel="stylesheet"
+    type="text/css"
+    href="https://cdn.rawgit.com/abudaan/vega-multi-view/v1.1.5/build/vmv.css"
+/>
 ```

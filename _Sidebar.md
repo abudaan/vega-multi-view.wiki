@@ -1,0 +1,8 @@
+- How to use
+- Terminology
+- API
+- Configuration
+  - global configuration
+  - view specific configuration
+- More Examples
+- Add to your own project

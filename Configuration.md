@@ -1,0 +1,1 @@
+Let's have a look at what the configurations actually look like. Below I have chosen to use YAML because it provides a clear syntax but of course you can define your configuration in any supported format.

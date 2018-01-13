@@ -5,6 +5,6 @@
   - global configuration
   - view specific configuration
   - leaflet
-  - data binding
+  - [[data binding|data-binding]]
 - More Examples
 - Add to your own project

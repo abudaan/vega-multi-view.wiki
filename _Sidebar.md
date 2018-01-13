@@ -10,6 +10,7 @@
   - [[Global configuration|global-configuration]]
   - [[View specific configuration|view-specific-configuration]]
   - [[Leaflet|leaflet]]
+  - [[Publish and subscribe signals|publish-subscribe]]
   - [[Data binding|data-binding]]
 - More Examples
 - Add to your own project

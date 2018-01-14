@@ -92,12 +92,11 @@ type DatasetType = {
 };
 
 type ActionUnionType =
+    | 'change'
+    | 'remove'
+    | 'insert'
     | 'replace_all'
     | 'remove_all'
-    | 'replace'
-    | 'remove'
-    | 'change'
-    | 'insert'
 ;
 
 type TestUnionType =

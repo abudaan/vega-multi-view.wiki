@@ -101,7 +101,7 @@ type ActionUnionType =
 ;
 ```
 
-A signal or array of signals that will be available for the other views to listen to.
+A signal or array of signals that will be available for the other views to listen to. An explanation of the `dataset` key can be found in the [[data binding chapter|data-binding]].
 
 #### `subscribe: SignalType | Array<SignalType>`
 

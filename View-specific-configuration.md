@@ -84,7 +84,7 @@ type DatasetType = {
     [action: string]: ActionUnionType
     [select: string]?: {
         [field: string]: string,
-        [test: string]: string,
+        [test: string]: TestUnionType,
     },
     [update: string]?: {
         [fields: string]: Array<string>,
@@ -98,6 +98,13 @@ type ActionUnionType =
     | 'remove'
     | 'change'
     | 'insert'
+;
+
+type TestUnionType =
+    | '=='
+    | '!='
+    | '<'
+    | '>'
 ;
 ```
 

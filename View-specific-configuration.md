@@ -75,8 +75,30 @@ Whether or not the Vega view should be added as a layer to a Leaflet map. Defaul
 // @flow
 type SignalType = {
     [signal: string]: string,
-    [as: string]: string,
+    [as: string]?: string,
+    [dataset: string]?: DatasetType,
 };
+
+type DatasetType = {
+    [name: string]: string,
+    [action: string]: ActionUnionType
+    [select: string]?: {
+        [field: string]: string,
+        [test: string]: string,
+    },
+    [update: string]?: {
+        [fields: string]: Array<string>,
+    },
+};
+
+type ActionUnionType =
+    | 'replace_all'
+    | 'remove_all'
+    | 'replace'
+    | 'remove'
+    | 'change'
+    | 'insert'
+;
 ```
 
 A signal or array of signals that will be available for the other views to listen to.

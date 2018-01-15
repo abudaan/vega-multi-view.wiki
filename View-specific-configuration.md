@@ -76,15 +76,15 @@ Whether or not the Vega view should be added as a layer to a Leaflet map. Defaul
 type SignalType = {
     [signal: string]: string,
     [as: string]?: string,
-    [dataset: string]?: DatasetType,
+    [query: string]?: QueryType,
 };
 
-type DatasetType = {
-    [name: string]: string,
+type QueryType = {
+    [dataset: string]: string,
     [action: string]: ActionUnionType
     [select: string]?: {
         [field: string]: string,
-        [test: string]: TestUnionType,
+        [test: string]?: TestUnionType,
     },
     [update: string]?: {
         [fields: string]: Array<string>,
@@ -107,7 +107,7 @@ type TestUnionType =
 ;
 ```
 
-A signal or array of signals that will be available for the other views to listen to. An explanation of the `dataset` key can be found in the [[data binding chapter|data-binding]].
+A signal or array of signals that will be available for the other views to listen to. An explanation of the `query` object can be found in the [[data binding chapter|data-binding]].
 
 #### `subscribe: SignalType | Array<SignalType>`
 

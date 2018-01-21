@@ -40,14 +40,12 @@ width: 0 # don't define width or set it to 0
 height: 0 # don't define height or set it to 0
 signals:
 - name: width
-  update: "containerSize()[0] - padding.left - padding.right"
   on:
     - events:
         source: window
         type: resize
       update: "containerSize()[0] - padding.left - padding.right"
 - name: height
-  update: "containerSize()[1] - padding.top - padding.bottom"
   on:
     - events:
         source: window
